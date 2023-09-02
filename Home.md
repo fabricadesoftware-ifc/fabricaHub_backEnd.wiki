@@ -1,1 +1,1 @@
-Welcome to the fabricaManager_backEnd wiki!
+Esta documentação fornece um guia abrangente para o projeto Fábrica Manager.
