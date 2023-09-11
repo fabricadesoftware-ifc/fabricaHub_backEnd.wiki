@@ -40,6 +40,7 @@
 - **Local**: `CharField`
 - **Arquivo**: FileField
 - **Link**: `URLField`
+- **Local**: `CharField` <!-- para Conferências -->
 - **Autores**: `ManyToManyField`
 
 ### Notícias
