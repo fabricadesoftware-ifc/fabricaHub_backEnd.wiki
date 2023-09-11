@@ -6,39 +6,43 @@
 - **Atualizado**: `DateTimeField`
 - **Publicado**: `BooleanField`
 - **Coordenadores**: `ManyToManyField`
-- **Tecnologia**: `ManyToManyField`
+- **Tecnologias**: `ManyToManyField`
 - **Imagens**: `ImageField`
 - **Membros**: `ManyToManyField`
+- **Notícias**: `ManyToManyField`
+- **Publicações**: `ManyToManyField`
+- **Parceiros**: `ManyToManyField`
+- **Campo Adicional**: `JSONField`
+
 
 ### Links
 
-- **Type**: `CharField`
-- **Link**: `URLField`
-- **Adicionais**: `TextField`
+<!-- esse link está relacionado com projetos ou membros? -->
 
-### Novidades
-
-- **Tags**: `ManyToManyField`
-- **Title**: `CharField`
-- **Icon**: `ImageField`
+- **Icone**: `CharField`
+- **URL**: `URLField`
 
 ### Membros
 
 - **Tipo**: `ChoiceField`
 - **Nome**: `CharField`
 - **Email**: `EmailField`
-- **Links**: `ForeignKey`
-- **Type**: `CharField`
-- **Link**: `URLField`
+- **Links**: `ManyToManField`
 
 ### Publicações
 
+- **Tipo**: `ChoiceField`
+- **Ano**: `IntegerField`
+- **Título**: `CharField`
+- **Data**: `DateTimeField`
+- **Resumo**: `TextField`
+- **Referências**: `ManyToManyField`
+- **Local**: `CharField`
+- **Arquivo**: FileField
+- **Link**: `URLField`
+- **Autores**: `ManyToManyField`
+
+### Notícias
+
 > Nota: Esses dados virão de outro banco de dados, o Fábrica News
 
-- **Ano**: `IntegerField`
-- **Title**: `CharField`
-- **Data**: `DateTimeField`
-- **Descrição**: `TextField`
-- **Local**: `CharField`
-- **Link**: `URLField`
-- **Membro**: `ManyToManyField`
