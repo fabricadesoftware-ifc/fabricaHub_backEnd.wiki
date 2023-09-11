@@ -38,7 +38,7 @@
 - **Resumo**: `TextField`
 - **Referências**: `ManyToManyField`
 - **Local**: `CharField`
-- **Arquivo**: FileField
+- **Arquivo**: `FileField`
 - **Link**: `URLField`
 - **Local**: `CharField` <!-- para Conferências -->
 - **Autores**: `ManyToManyField`
